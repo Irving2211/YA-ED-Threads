@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="YA-ED Threads" content="width=device-width, initial-scale=1.0">
+  <title>Tienda de Playeras</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background: #111;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 10px;
+    }
+    nav a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1520975918311-7bdb9c7e26f5?auto=format&fit=crop&w=1400&q=80') no-repeat center center/cover;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2rem;
+      font-weight: bold;
+      text-align: center;
+      padding: 10px;
+    }
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 30px;
+    }
+    .producto {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+    .producto:hover {
+      transform: scale(1.05);
+    }
+    .producto img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+    .producto-info {
+      padding: 15px;
+      text-align: center;
+    }
+    .producto-info h3 {
+      margin: 10px 0;
+    }
+    .btn {
+      display: inline-block;
+      background: #111;
+      color: white;
+      padding: 10px 15px;
+      margin-top: 10px;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 20px;
+    }
+    /* Botón flotante WhatsApp */
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: white;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+      text-decoration: none;
+      z-index: 1000;
+      transition: transform 0.3s;
+    }
+    .whatsapp:hover {
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>YA-ED Threads</h1>
+    <nav>
+      <a href="#productos">Productos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    ¡Estilo que te representa!
+  </section>
+
+  <section id="productos" class="productos">
+    <div class="producto">
+      <img src="images/Audi.png" alt="Playera Audi">
+      <div class="producto-info">
+        <h3>Playera Audi</h3>
+        <p>$250 MXN</p>
+        <a href="#" class="btn">Comprar</a>
+      </div>
+    </div>
+
+    <div class="producto">
+      <img src="images/Corazon-roto.png" alt="Playera CR">
+      <div class="producto-info">
+        <h3>Playera CR</h3>
+        <p>$250 MXN</p>
+        <a href="#" class="btn">Comprar</a>
+      </div>
+    </div>
+
+    <div class="producto">
+      <img src="images/Porsche.png" alt="Playera Porsche">
+      <div class="producto-info">
+        <h3>Playera Porsche</h3>
+        <p>$250 MXN</p>
+        <a href="#" class="btn">Comprar</a>
+      </div>
+    </div>
+ 
+<div class="producto">
+  <img src="images/T3r-Elemento.png" alt="Playera T3r Elemento">
+  <div class="producto-info">
+    <h3>Playera T3r Elemento</h3>
+    <p>$220 MXN</p>
+    <a href="https://wa.me/527711114094?text=Hola%20quiero%20comprar%20la%20Playera%20T3r%20Elemento" class="btn" target="_blank">Comprar</a>
+  </div>
+</div>
+
+<div class="producto">
+  <img src="images/Sorry.png" alt="Playera T3r Sorry">
+  <div class="producto-info">
+    <h3>Playera Sorry</h3>
+    <p>$250 MXN</p>
+    <a href="https://wa.me/527711114094?text=Hola%20quiero%20comprar%20la%20Playera%20T3r%20Elemento" class="btn" target="_blank">Comprar</a>
+  </div>
+</div>
+
+<div class="producto">
+  <img src="images/Money.png" alt="Playera Money">
+  <div class="producto-info">
+    <h3>Playera Money</h3>
+    <p>$250 MXN</p>
+    <a href="https://wa.me/527711114094?text=Hola%20quiero%20comprar%20la%20Playera%20T3r%20Elemento" class="btn" target="_blank">Comprar</a>
+  </div>
+</div>
+
+
+  <footer id="contacto">
+    <p>📧 contacto@playeras.com | 📞 +52 771 111 4094</p>
+    <p>© 2025 YA-ED Threads</p>
+  </footer>
+
+  <!-- Botón flotante WhatsApp -->
+  <a href="https://wa.me/527711114094?text=Hola%20quiero%20información%20sobre%20las%20playeras" class="whatsapp" target="_blank">
+    ☎
+  </a>
+</body>
+</html>
